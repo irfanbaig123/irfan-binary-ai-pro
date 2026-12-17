@@ -1,0 +1,146 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IRFAN BINARY AI PRO</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#07101e;color:white;font-family:Arial;padding:14px}
+header{text-align:center;padding:18px}
+.logo{font-size:38px;color:#f5c542}
+h1{color:#f5c542;font-size:24px}
+.sub{color:#9eafc5;font-size:12px}
+.card{background:#111f32;border:1px solid #263c58;border-radius:13px;padding:15px;margin:13px 0}
+label{display:block;margin:12px 0 6px;color:#cbd5e1}
+select,input{width:100%;padding:12px;background:#081526;color:white;border:1px solid #344b68;border-radius:8px}
+button{width:100%;padding:14px;margin-top:15px;background:#e5b52e;color:#101827;font-weight:bold;border:0;border-radius:9px;font-size:16px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.stat{background:#09182a;padding:12px;border-radius:8px;text-align:center;font-size:13px}
+.signal{text-align:center;font-size:27px;font-weight:bold;padding:18px;color:#f5c542}
+.small{font-size:12px;color:#95a6bd;text-align:center}
+h3{color:#f5c542;margin-top:4px}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">♛</div>
+<h1>IRFAN BINARY AI PRO</h1>
+<div class="sub">ADVANCED MARKET ANALYSIS SYSTEM</div>
+</header>
+
+<div class="card">
+<h3>⚙️ Trading Settings</h3>
+
+<label>Broker</label>
+<select id="broker">
+<option>Quotex</option><option>Pocket Option</option>
+<option>IQ Option</option><option>Olymp Trade</option>
+<option>Binomo</option><option>Deriv</option>
+<option>ExpertOption</option><option>CloseOption</option>
+<option>Binarium</option><option>RaceOption</option>
+<option>Exnova</option><option>Spectre.ai</option>
+</select>
+
+<label>Market</label>
+<select id="market">
+<option>OTC</option><option>Live Forex</option>
+<option>Gold</option><option>Crypto</option><option>Indices</option>
+</select>
+
+<label>Trading Pair</label>
+<select id="pair">
+<option>EUR/USD</option><option>GBP/USD</option>
+<option>USD/JPY</option><option>GBP/JPY</option>
+<option>AUD/USD</option><option>USD/CAD</option>
+<option>USD/CHF</option><option>EUR/JPY</option>
+<option>EUR/GBP</option><option>GBP/CHF</option>
+<option>XAU/USD - GOLD</option><option>XAG/USD - SILVER</option>
+<option>BTC/USD</option><option>ETH/USD</option>
+<option>BNB/USD</option><option>SOL/USD</option>
+<option>XRP/USD</option><option>LTC/USD</option>
+</select>
+
+<label>Timeframe</label>
+<select id="timeframe">
+<option>M1</option><option>M5</option>
+<option>M15</option><option>M30</option>
+<option>H1</option><option>H4</option><option>D1</option>
+</select>
+
+<label>Expiry</label>
+<select id="expiry">
+<option>1 Minute</option><option>2 Minutes</option>
+<option>3 Minutes</option><option>5 Minutes</option>
+<option>10 Minutes</option><option>15 Minutes</option>
+</select>
+
+<label>Daily Signal Limit</label>
+<select id="limit">
+<option>10 Signals</option><option>20 Signals</option>
+<option>30 Signals</option>
+</select>
+
+<button onclick="analyze()">⚡ ANALYZE MARKET</button>
+</div>
+
+<div class="card">
+<h3>🤖 AI SIGNAL</h3>
+<div class="signal" id="signal">WAITING FOR DATA</div>
+<div class="small" id="details">Live market data is not connected.</div>
+</div>
+
+<div class="card">
+<h3>📊 Analysis Modules</h3>
+<div class="grid">
+<div class="stat">Price Action</div>
+<div class="stat">Candlestick</div>
+<div class="stat">SMC</div>
+<div class="stat">Market Structure</div>
+<div class="stat">Liquidity Sweep</div>
+<div class="stat">CHoCH / BOS</div>
+<div class="stat">FVG / OB</div>
+<div class="stat">Support / Resistance</div>
+<div class="stat">EMA 9/20/50</div>
+<div class="stat">EMA 100/200</div>
+<div class="stat">RSI / MACD</div>
+<div class="stat">Stochastic</div>
+<div class="stat">Bollinger Bands</div>
+<div class="stat">ATR / ADX</div>
+<div class="stat">VWAP</div>
+<div class="stat">Volume Analysis</div>
+</div>
+</div>
+
+<div class="card">
+<h3>📈 Signal Performance</h3>
+<div class="grid">
+<div class="stat">Total Signals<br><b id="total">0</b></div>
+<div class="stat">Verified Wins<br><b id="wins">0</b></div>
+<div class="stat">Verified Losses<br><b id="losses">0</b></div>
+<div class="stat">Accuracy<br><b id="accuracy">0%</b></div>
+</div>
+</div>
+
+<div class="card">
+<h3>📜 Signal History</h3>
+<div id="history" class="small">No verified signals yet.</div>
+</div>
+
+<div class="small">
+IRFAN BINARY AI PRO<br>
+Real AI and verified signals require a connected market data API and secure backend.<br>
+No guaranteed profit or accuracy.
+</div>
+
+<script>
+function analyze(){
+ document.getElementById("signal").textContent="DATA NOT CONNECTED";
+ document.getElementById("details").textContent=
+ "Connect a real market feed and AI backend to calculate CALL or PUT. No fabricated signal will be generated.";
+}
+</script>
+</body>
+</html>
